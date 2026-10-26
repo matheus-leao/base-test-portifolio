@@ -1,0 +1,32 @@
+{
+  "name": "e2e",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cypress.config.js",
+  "scripts": {
+    "test": "npx cypress run",
+    "prettier": "npx prettier . --write"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@cucumber/cucumber": "^13.3.0",
+    "@faker-js/faker": "^10.6.0",
+    "cypress": "^16.2.0",
+    "cypress-cucumber-preprocessor": "^4.3.1",
+    "prettier": "3.9.10"
+  },
+  "dependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "chai": "^6.3.0",
+    "cucumber": "^6.0.7",
+    "open": "^11.0.4"
+  },
+  "cypress-cucumber-preprocessor": {
+    "stepDefinitions": "cypress/support/steps/**/*.{js,ts}",
+    "filterSpecs": true,
+    "omitFiltered": true,
+    "nonGlobalStepDefinitions": true
+  }
+}
